@@ -23,3 +23,17 @@
 
 # Technical
 ## Frontend
+![](https://cdn.discordapp.com/attachments/842089444559421470/973523125918638080/unknown.png)
+## พัฒนาโดยใช้ Vuejs
+- home.js
+```bash
+หน้า home เป็นหน้ารายละเอียดวัคซีน เวลาจอง และอื่นๆ
+```
+- login.js
+```bash
+หน้า login เป็นหน้าขอ OTP จากมือถือ
+```
+- profile.js
+```bash
+หน้า profile เป็นหน้ากรอกรายละเอียดส่วนบุคคล และเลือกวันเวลาจองวัคซีน
+```
