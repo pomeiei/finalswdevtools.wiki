@@ -4,8 +4,17 @@
 
 ### UI FLOW
 ## เข้าสู่หน้า OTP
-![](https://media.discordapp.net/attachments/842089444559421470/973513859216338954/unknown.png?width=464&height=669)
+   ![](https://media.discordapp.net/attachments/842089444559421470/973513859216338954/unknown.png?width=464&height=669)
+
 ## หน้า OTP
-![](https://media.discordapp.net/attachments/842089444559421470/973513968872210492/unknown.png?width=1013&height=670)
+   ![](https://media.discordapp.net/attachments/842089444559421470/973513968872210492/unknown.png?width=1013&height=670)
+
 ## หน้า กรอกข้อมูลและจองวัคซีน
-![](https://media.discordapp.net/attachments/842089444559421470/973514177933115472/unknown.png?width=359&height=670)
+   ![](https://media.discordapp.net/attachments/842089444559421470/973514177933115472/unknown.png?width=359&height=670)
+
+- Acceptance test
+
+| case no | case name | case description | input : OTP | input : คำนำหน้า | input : ชื่อ | input : นามสกุล | input : เพศ | input : วัน-เดือน-ปี เกิด | input : บัตรประจำตัว | input : หมายเลขบัตรประจำตัว | input : หมายเลขโทรศัพท์ของผู้รับวัคซีน | input : Line ID | input : อีเมล | input : บ้านเลขที่* | input : หมู่ | input : หมู่บ้าน | input : อาคาร / ชั้น / ห้อง | input : ถนน | input : ซอย | input : พิมพ์ ตำบล อำเภอ จังหวัด หรือ รหัสไปรษณีย์ (อย่างใด อย่างหนึ่ง) เพื่อระบุที่อยู่ของคุณ | Expected result |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | ลงทะเบียนสำเร็จ | ลงทะเบียนสำเร็จ | 1234 | นาย | ภคิน | เลิศพรสุขสวัสดิ์ | ชาย | 17-01-2544 | บัตรประชาชน | 1111111111111 | 063-333-3333 | - | - | 123/1 | - | หมู | หมา | กา | ไก่ | 10110 | โชว์หน้ายืนยการจองวัคซีน |
+| 2 | ลงทะเบียนไม่สำเร็จ | กรอกข้อมูลไม่ครบทุกช่อง |  | นาย | ภคิน | เลิศพรสุขสวัสดิ์ | ชาย | 17-01-2544 | บัตรประชาชน |  | 063-333-3333 | - | - | 123/1 | - | หมู | หมา | กา | ไก่ | 10110 | โชว์ message ว่า ให้กรอกข้อมูลให้ครบ |
